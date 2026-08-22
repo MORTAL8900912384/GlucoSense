@@ -1,0 +1,5 @@
+anomaly_type,n_injected,caught_by_rule,catch_rate_rule,caught_by_statistical,catch_rate_statistical,caught_by_ml,catch_rate_ml
+contextual_outlier,180,0,0.0,73,0.40555555555555556,48,0.26666666666666666
+impossible_spike,180,179,0.9944444444444445,166,0.9222222222222223,166,0.9222222222222223
+impossible_value,180,180,1.0,174,0.9666666666666667,164,0.9111111111111111
+stuck_sensor,180,0,0.0,0,0.0,28,0.15555555555555556
